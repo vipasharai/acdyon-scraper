@@ -29,3 +29,10 @@ Controlled request rate (350–650ms jitter delay) → Timeout handling → Back
 ### 5. AI Usage & Verification Audit
 * **AI Assistance:** Accelerated initial HTML layout and boilerplate Pydantic schema typing.
 * **Personally Written & Verified:** Built the circuit-breaker state logic, HTTP 429 fault-injection engine in Chaos Lab, and telemetry event logging.
+
+---
+
+### 6. Bonus Round — Hidden Verification Easter Egg
+* **UI Trigger:** A client-side keyboard listener is embedded directly into the telemetry interface.
+* **How to Test:** Focus anywhere on the live dashboard page and type `acdyon` sequentially on your keyboard.
+* **Behavior:** Automatically launches the interactive animated **Senior Ingestion Engineer Verification Badge** with live latency telemetry status.
