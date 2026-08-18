@@ -6,7 +6,6 @@ A production-grade, fault-tolerant job ingestion microservice built with **FastA
 
 ## 🚀 Live Demo & Repository
 * **Live Deployment:** [https://acdyon-scraper-1.onrender.com](https://acdyon-scraper-1.onrender.com)
-* **GitHub Repository:** [https://github.com/vipasharai/acdyon-scraper](https://github.com/vipasharai/acdyon-scraper)
 
 ---
 
